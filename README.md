@@ -29,14 +29,14 @@ This skill forces a structured risk assessment **before** any action is taken.
 ```bash
 mkdir -p ~/.claude/skills/risk-check
 curl -o ~/.claude/skills/risk-check/SKILL.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/claude-risk-check/main/SKILL.md
+  https://raw.githubusercontent.com/SenecoVeritas/claude-risk-check/main/SKILL.md
 ```
 
 ### Option 2: Per project
 ```bash
 mkdir -p .claude/skills/risk-check
 curl -o .claude/skills/risk-check/SKILL.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/claude-risk-check/main/SKILL.md
+  https://raw.githubusercontent.com/SenecoVeritas/claude-risk-check/main/SKILL.md
 ```
 
 ## Usage
